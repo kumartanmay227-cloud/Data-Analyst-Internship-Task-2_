@@ -1,0 +1,54 @@
+TASK 2 - POWER BI BUILD GUIDE
+
+Dataset: cleaned_dataset.csv
+
+1. Open Power BI Desktop.
+2. Home > Get Data > Text/CSV > select cleaned_dataset.csv.
+3. Click Transform Data and confirm:
+   - order_date = Date
+   - units_sold = Whole Number
+   - unit_price, sales_amount, profit = Decimal Number
+4. Click Close & Apply.
+
+Create these visuals:
+
+A) KPI Cards
+- Total Sales: Sum of sales_amount
+- Total Profit: Sum of profit
+- Total Orders: Count of order_id
+- Units Sold: Sum of units_sold
+
+B) Clustered Bar/Column Chart
+- Axis: product_category
+- Values: Sum of sales_amount
+Title: Sales by Product Category
+
+C) Line Chart
+- X-axis: order_date
+- Y-axis: Sum of sales_amount
+Use Month/Year level.
+Title: Monthly Sales Trend
+
+D) Bar Chart
+- Axis: city
+- Values: Sum of sales_amount
+Title: Sales by City
+
+E) Donut or Column Chart
+- Legend/Axis: segment
+- Values: Sum of sales_amount
+Title: Sales by Customer Segment
+
+Suggested slicers:
+- City
+- Product Category
+- Segment
+- Order Date
+
+Key insights:
+- Top category: Dresses
+- Top city: Hyderabad
+- Leading segment: B2C
+- Best month: 2024-11
+
+Keep the dashboard simple: one page, clear titles, limited colors, and no unnecessary decoration.

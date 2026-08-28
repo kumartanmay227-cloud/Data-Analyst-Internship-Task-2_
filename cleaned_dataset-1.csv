@@ -1,0 +1,301 @@
+order_id,customer_name,product_category,product_name,units_sold,unit_price,discount_pct,sales_amount,order_date,city,segment,profit
+1000,Aarav Patel,Accessories,Belts,4,3761.41,0.31,10381.49,22-11-2024,Ahmedabad,B2B,1021.42
+1001,Karan Mehta,T-Shirts,Graphic Tee,4,1607.5,0.27,4693.9,08-03-2025,Ahmedabad,B2C,346.38
+1002,Arjun Gupta,T-Shirts,Oversized T-shirt,6,4093.5,0.19,19894.41,22-01-2025,Hyderabad,B2C,-230.85
+1003,Ananya Patel,T-Shirts,Classic Tee,2,4372.47,0.16,7345.75,15-06-2024,Hyderabad,B2C,2746.62
+1004,Tanvi Singh,Accessories,Belts,4,1067.99,0.35,2776.77,24-07-2025,Delhi,B2B,2287.21
+1005,Priya Kumar,Jackets,Leather Jacket,4,2965.75,0.07,11032.59,14-04-2025,Ahmedabad,B2C,1245.47
+1006,Nikhil Mehta,Jackets,Leather Jacket,6,2781.34,0.18,13684.19,22-11-2024,Pune,B2C,1721.92
+1007,Meera Mehta,Dresses,Maxi Dress,4,2786.84,0.21,8806.41,03-07-2025,Hyderabad,B2C,174.0
+1008,Aarav Patel,Jeans,Ripped Denim,4,2686.1,0.21,8488.08,03-06-2025,Hyderabad,B2C,-353.8
+1009,Tanvi Gupta,Dresses,Maxi Dress,4,2781.34,0.31,7676.5,22-11-2024,Mumbai,B2C,1927.63
+1010,Rohan Yadav,T-Shirts,Graphic Tee,4,2781.34,0.21,8789.03,06-07-2025,Hyderabad,B2B,2980.6
+1011,Pooja Jain,Accessories,Sunglasses,4,2781.34,0.21,8789.03,21-07-2025,Delhi,B2C,1831.36
+1012,Aditya Sharma,T-Shirts,Graphic Tee,6,2781.34,0.21,13183.55,22-11-2024,Bengaluru,B2B,2138.48
+1013,Arjun Kumar,Shoes,Loafers,4,2290.82,0.26,6780.83,10-04-2024,Hyderabad,B2C,2446.69
+1014,Neha Jain,Jeans,Straight Cut,4,2781.34,0.21,8789.03,18-03-2024,Bengaluru,B2C,-797.65
+1015,Aditya Verma,Dresses,Maxi Dress,3,2562.38,0.32,5227.26,03-01-2024,Bengaluru,B2C,692.03
+1016,Rohan Verma,Accessories,Caps,5,2781.34,0.21,10986.29,03-03-2024,Delhi,B2C,907.15
+1017,Vivaan Jain,Dresses,Wrap Dress,2,622.05,0.21,982.84,17-02-2025,Ahmedabad,B2C,1378.08
+1018,Sneha Reddy,Dresses,Maxi Dress,4,4693.12,0.21,14830.26,01-09-2024,Hyderabad,B2B,264.71
+1019,Pooja Reddy,T-Shirts,Classic Tee,4,644.33,0.21,2036.08,23-12-2024,Hyderabad,B2C,-369.01
+1020,Tanvi Jain,Dresses,Bodycon,1,2906.63,0.04,2790.36,27-09-2024,Bengaluru,B2B,89.39
+1021,Ishaan Verma,Dresses,Wrap Dress,4,1540.72,0.32,4190.76,04-04-2024,Hyderabad,B2C,-985.82
+1022,Rahul Yadav,Jeans,Boyfriend Jeans,4,2936.26,0.21,9278.58,22-11-2024,Hyderabad,B2C,1210.1
+1023,Vivaan Patel,Shoes,Loafers,6,4041.77,0.31,16732.93,22-11-2024,Bengaluru,B2C,625.51
+1024,Ananya Singh,Dresses,Wrap Dress,3,416.5,0.12,1099.56,22-11-2024,Mumbai,B2B,2488.67
+1025,Neha Yadav,Shoes,Loafers,6,4038.12,0.21,19140.69,02-12-2024,Hyderabad,B2C,1565.93
+1026,Aarav Kumar,Shoes,Boots,5,2781.34,0.09,12655.1,20-03-2025,Hyderabad,B2B,1424.84
+1027,Meera Reddy,Dresses,Maxi Dress,4,3631.29,0.21,11474.88,05-07-2025,Ahmedabad,B2C,725.19
+1028,Tanvi Gupta,Accessories,Sunglasses,4,3682.85,0.21,11637.81,22-02-2025,Hyderabad,B2C,-490.85
+1029,Rahul Reddy,Shoes,Slip-ons,4,2875.3,0.21,9085.95,16-03-2025,Hyderabad,B2B,767.14
+1030,Aman Yadav,Accessories,Watches,3,1633.8,0.22,3823.09,28-08-2024,Ahmedabad,B2B,-902.3
+1031,Tanvi Kumar,Jeans,Ripped Denim,4,3259.9,0.21,10301.28,21-05-2025,Delhi,B2C,2441.76
+1032,Ananya Singh,T-Shirts,Oversized T-shirt,4,2919.81,0.04,11212.07,20-04-2025,Bengaluru,B2C,269.19
+1033,Karan Yadav,Shoes,Slip-ons,3,2530.97,0.21,5998.4,10-10-2024,Ahmedabad,B2C,759.49
+1034,Ananya Patel,Accessories,Sunglasses,6,2838.72,0.21,13455.53,05-06-2024,Hyderabad,B2B,323.53
+1035,Vivaan Verma,Shoes,Slip-ons,4,3918.04,0.01,15515.44,22-11-2024,Hyderabad,B2C,2013.9
+1036,Riya Verma,Shoes,Loafers,5,436.42,0.21,1723.86,18-02-2025,Bengaluru,B2B,2922.89
+1037,Meera Reddy,Dresses,Maxi Dress,4,694.55,0.3,1944.74,23-09-2024,Bengaluru,B2C,350.0
+1038,Sneha Patel,Shoes,Boots,2,3820.41,0.21,6036.25,22-11-2024,Delhi,B2C,-875.88
+1039,Aarav Reddy,Jeans,Straight Cut,3,2525.74,0.21,5986.0,21-04-2025,Hyderabad,B2B,1423.57
+1040,Rahul Patel,Accessories,Belts,2,4665.77,0.32,6345.45,22-07-2024,Ahmedabad,B2C,1788.77
+1041,Nikhil Sharma,Jackets,Puffer Coat,6,3409.15,0.21,16159.37,13-01-2024,Mumbai,B2B,2843.15
+1042,Rohan Mehta,Accessories,Caps,3,4837.73,0.21,11465.42,05-07-2025,Hyderabad,B2C,2406.85
+1043,Pooja Verma,T-Shirts,Crop Top,4,3440.49,0.21,10871.95,28-11-2024,Hyderabad,B2C,33.41
+1044,Karan Sharma,Jackets,Denim Jacket,4,702.38,0.17,2331.9,02-05-2025,Bengaluru,B2C,-931.03
+1045,Meera Verma,Jackets,Bomber Jacket,5,2034.4,0.12,8951.36,17-07-2025,Bengaluru,B2C,226.49
+1046,Neha Gupta,Jeans,Slim Fit Jeans,2,4769.12,0.07,8870.56,10-10-2024,Bengaluru,B2C,131.99
+1047,Kavya Verma,T-Shirts,Graphic Tee,6,2781.34,0.21,13183.55,07-10-2024,Bengaluru,B2C,1789.67
+1048,Arjun Sharma,Jeans,Ripped Denim,4,2549.96,0.21,8057.87,22-11-2024,Mumbai,B2B,966.99
+1049,Rohan Singh,Dresses,Maxi Dress,4,700.35,0.21,2213.11,02-03-2025,Ahmedabad,B2C,1090.29
+1050,Kavya Reddy,Shoes,Slip-ons,4,3218.83,0.26,9527.74,31-07-2024,Mumbai,B2B,-40.54
+1051,Rahul Sharma,Dresses,Maxi Dress,4,3090.91,0.21,9767.28,16-10-2024,Mumbai,B2C,-66.3
+1052,Sneha Kumar,Jackets,Bomber Jacket,4,1000.25,0.21,3160.79,02-03-2024,Hyderabad,B2B,-502.59
+1053,Meera Patel,Accessories,Sunglasses,4,2357.47,0.31,6506.62,22-11-2024,Delhi,B2C,1689.13
+1054,Rahul Yadav,Jackets,Puffer Coat,4,4605.54,0.21,14553.51,18-05-2025,Hyderabad,B2C,284.23
+1055,Ishaan Mehta,T-Shirts,Graphic Tee,4,4742.41,0.19,15365.41,18-11-2024,Hyderabad,B2C,1058.39
+1056,Sneha Sharma,T-Shirts,Oversized T-shirt,4,3226.38,0.15,10969.69,22-11-2024,Hyderabad,B2B,2523.39
+1057,Aarav Reddy,Shoes,Sneakers,4,1760.53,0.21,5563.27,18-08-2024,Mumbai,B2C,2328.57
+1058,Aman Patel,Shoes,Boots,4,4907.15,0.21,15506.59,27-01-2025,Bengaluru,B2C,2517.31
+1059,Sneha Gupta,T-Shirts,Crop Top,4,312.06,0.29,886.25,16-05-2025,Bengaluru,B2C,329.76
+1060,Pooja Gupta,Dresses,Casual Midi,4,1422.39,0.3,3982.69,21-11-2024,Hyderabad,B2B,2953.66
+1061,Riya Sharma,Accessories,Watches,3,3073.85,0.31,6362.87,22-11-2024,Pune,B2B,2483.73
+1062,Riya Patel,Jeans,Slim Fit Jeans,6,2168.17,0.21,10277.13,30-06-2025,Bengaluru,B2C,1164.06
+1063,Ananya Patel,Dresses,Maxi Dress,4,2339.67,0.21,7393.36,12-04-2024,Hyderabad,B2C,-816.04
+1064,Kabir Gupta,T-Shirts,Crop Top,4,2781.34,0.2,8900.29,22-11-2024,Hyderabad,B2C,1732.54
+1065,Ananya Yadav,Shoes,Loafers,4,1500.04,0.21,4740.13,21-10-2024,Mumbai,B2B,2780.94
+1066,Sneha Patel,Dresses,Bodycon,4,1236.32,0.17,4104.58,02-01-2025,Hyderabad,B2C,2911.78
+1067,Priya Sharma,Accessories,Caps,4,3958.06,0.32,10765.92,20-10-2024,Hyderabad,B2B,1546.47
+1068,Rohan Kumar,Dresses,Bodycon,4,1751.98,0.2,5606.34,02-04-2024,Hyderabad,B2B,-196.82
+1069,Aman Jain,Dresses,Bodycon,5,1507.76,0.17,6257.2,12-12-2024,Mumbai,B2B,2016.61
+1070,Karan Gupta,Jeans,Ripped Denim,2,365.42,0.16,613.91,25-09-2024,Hyderabad,B2C,1699.35
+1071,Tanvi Jain,Shoes,Sneakers,6,1340.43,0.21,6353.64,05-11-2024,Pune,B2C,2785.05
+1072,Arjun Kumar,Jackets,Leather Jacket,4,937.62,0.23,2887.87,07-07-2025,Pune,B2B,1619.69
+1073,Priya Sharma,Shoes,Slip-ons,6,2781.34,0.08,15353.0,11-01-2025,Hyderabad,B2C,592.56
+1074,Pooja Kumar,Jeans,Slim Fit Jeans,4,2781.34,0.34,7342.74,07-12-2024,Ahmedabad,B2C,2319.27
+1075,Nikhil Verma,Dresses,Wrap Dress,4,993.5,0.0,3974.0,28-05-2024,Pune,B2C,1644.23
+1076,Aarav Gupta,T-Shirts,Graphic Tee,4,374.17,0.21,1182.38,22-11-2024,Mumbai,B2B,793.1
+1077,Pooja Jain,Jackets,Puffer Coat,4,503.82,0.3,1410.7,14-04-2025,Delhi,B2B,2389.19
+1078,Riya Yadav,Shoes,Sneakers,2,1813.93,0.21,2866.01,15-07-2025,Bengaluru,B2C,814.86
+1079,Arjun Kumar,Dresses,Casual Midi,4,3914.12,0.08,14403.96,21-08-2024,Bengaluru,B2B,663.96
+1080,Sneha Gupta,T-Shirts,Crop Top,4,4781.88,0.17,15875.84,28-03-2024,Hyderabad,B2C,-479.54
+1081,Arjun Mehta,T-Shirts,Crop Top,6,4723.31,0.32,19271.1,21-10-2024,Mumbai,B2C,1029.65
+1082,Ananya Kumar,Jeans,Ripped Denim,6,2027.54,0.2,9732.19,28-07-2025,Bengaluru,B2C,1435.98
+1083,Aarav Singh,Accessories,Sunglasses,5,1752.23,0.21,6921.31,02-08-2025,Pune,B2C,1532.69
+1084,Aman Verma,T-Shirts,Classic Tee,4,1902.21,0.25,5706.63,22-11-2024,Delhi,B2C,-673.67
+1085,Riya Reddy,Shoes,Slip-ons,4,1313.17,0.12,4622.36,13-05-2025,Delhi,B2B,581.05
+1086,Aarav Verma,Dresses,Maxi Dress,5,3906.54,0.1,17579.43,24-05-2025,Pune,B2B,1130.33
+1087,Aditya Mehta,Jeans,Boyfriend Jeans,1,2460.84,0.21,1944.06,15-03-2025,Hyderabad,B2C,-539.31
+1088,Rahul Reddy,T-Shirts,Crop Top,4,4622.92,0.21,14608.43,06-09-2024,Bengaluru,B2C,583.07
+1089,Ananya Gupta,Jackets,Denim Jacket,3,2781.34,0.19,6758.66,23-12-2024,Pune,B2B,-588.78
+1090,Rahul Reddy,Jackets,Bomber Jacket,3,3380.89,0.21,8012.71,20-05-2025,Bengaluru,B2C,2696.62
+1091,Ishaan Singh,Dresses,Bodycon,4,2781.34,0.11,9901.57,27-02-2024,Hyderabad,B2B,807.66
+1092,Kavya Kumar,T-Shirts,Crop Top,4,4319.88,0.18,14169.21,21-07-2025,Bengaluru,B2C,1286.63
+1093,Tanvi Yadav,Jeans,Boyfriend Jeans,4,2781.34,0.21,8789.03,22-11-2024,Pune,B2C,-9.03
+1094,Aman Jain,Shoes,Slip-ons,4,2781.34,0.1,10012.82,12-12-2024,Hyderabad,B2C,318.76
+1095,Kavya Patel,Dresses,Casual Midi,4,3132.69,0.21,9899.3,24-05-2024,Hyderabad,B2B,1380.16
+1096,Karan Mehta,T-Shirts,Crop Top,4,4121.97,0.29,11706.39,23-06-2025,Hyderabad,B2C,447.31
+1097,Rahul Verma,Jackets,Denim Jacket,6,2585.47,0.21,12255.13,20-03-2024,Mumbai,B2C,2083.5
+1098,Ishaan Reddy,Accessories,Belts,3,1024.99,0.21,2429.23,18-06-2024,Hyderabad,B2C,1705.45
+1099,Tanvi Patel,Jeans,Ripped Denim,4,1424.09,0.27,4158.34,17-07-2024,Bengaluru,B2B,2077.75
+1100,Rahul Verma,Shoes,Slip-ons,4,2781.34,0.21,8789.03,15-01-2025,Bengaluru,B2C,-501.29
+1101,Priya Yadav,T-Shirts,Graphic Tee,4,2781.34,0.33,7453.99,06-04-2025,Hyderabad,B2C,585.82
+1102,Meera Kumar,Jackets,Bomber Jacket,6,1797.82,0.21,8521.67,22-11-2024,Hyderabad,B2C,889.82
+1103,Pooja Reddy,Jeans,Ripped Denim,1,389.32,0.21,307.56,22-11-2024,Hyderabad,B2B,204.6
+1104,Sneha Reddy,T-Shirts,Graphic Tee,4,2781.34,0.17,9234.05,11-06-2025,Pune,B2C,716.96
+1105,Ananya Reddy,Dresses,Bodycon,4,2781.34,0.18,9122.8,22-06-2025,Bengaluru,B2C,-918.66
+1106,Meera Gupta,Shoes,Sneakers,5,1978.34,0.21,7814.44,16-04-2024,Hyderabad,B2B,-822.66
+1107,Rahul Yadav,Dresses,Bodycon,4,4114.04,0.21,13000.37,13-04-2025,Delhi,B2C,-202.12
+1108,Kavya Jain,T-Shirts,Crop Top,4,2852.24,0.21,9013.08,14-07-2024,Delhi,B2C,1622.93
+1109,Kabir Mehta,Jackets,Puffer Coat,4,4504.8,0.34,11892.67,24-05-2025,Bengaluru,B2C,2204.59
+1110,Aditya Mehta,Accessories,Caps,4,1148.15,0.21,3628.15,01-12-2024,Bengaluru,B2C,1870.65
+1111,Kabir Yadav,Jeans,Ripped Denim,1,4584.55,0.15,3896.87,28-02-2024,Hyderabad,B2C,1052.34
+1112,Aarav Singh,Accessories,Watches,4,2359.41,0.21,7455.74,10-01-2025,Delhi,B2C,-386.25
+1113,Kabir Yadav,Shoes,Boots,2,2788.46,0.23,4294.23,26-04-2024,Bengaluru,B2C,547.95
+1114,Priya Patel,Dresses,Maxi Dress,4,2781.34,0.24,8455.27,22-11-2024,Mumbai,B2B,-309.37
+1115,Aditya Gupta,Accessories,Caps,4,605.21,0.31,1670.38,27-06-2024,Mumbai,B2B,2168.26
+1116,Aarav Gupta,Jeans,Ripped Denim,4,2496.81,0.05,9487.88,08-03-2024,Bengaluru,B2C,643.18
+1117,Rohan Gupta,Shoes,Sneakers,4,2781.34,0.18,9122.8,18-07-2025,Pune,B2B,1011.46
+1118,Aman Singh,T-Shirts,Classic Tee,5,2781.34,0.21,10986.29,20-12-2024,Mumbai,B2C,-214.79
+1119,Rohan Patel,Dresses,Bodycon,4,2662.09,0.21,8412.2,06-06-2024,Hyderabad,B2C,2695.72
+1120,Aditya Sharma,T-Shirts,Classic Tee,4,1543.88,0.21,4878.66,01-02-2024,Bengaluru,B2C,1567.63
+1121,Ananya Mehta,Jackets,Leather Jacket,5,3536.48,0.21,13969.1,20-04-2025,Pune,B2C,2445.94
+1122,Meera Singh,Jackets,Denim Jacket,6,799.06,0.21,3787.54,22-11-2024,Delhi,B2C,2781.54
+1123,Ananya Singh,Dresses,Casual Midi,6,3689.3,0.21,17487.28,11-06-2025,Hyderabad,B2B,-907.29
+1124,Ananya Verma,Shoes,Slip-ons,4,537.54,0.31,1483.61,26-04-2025,Mumbai,B2B,-464.26
+1125,Meera Gupta,Jackets,Denim Jacket,1,2980.32,0.21,2354.45,16-03-2024,Bengaluru,B2C,2301.25
+1126,Rohan Kumar,Dresses,Maxi Dress,4,4937.9,0.13,17183.89,05-06-2025,Delhi,B2C,-451.85
+1127,Aman Yadav,Jackets,Leather Jacket,3,2722.88,0.21,6453.23,15-06-2024,Hyderabad,B2C,345.49
+1128,Nikhil Patel,Dresses,Casual Midi,4,2031.28,0.34,5362.58,28-01-2024,Ahmedabad,B2C,-794.58
+1129,Aman Reddy,Shoes,Loafers,4,2781.34,0.01,11014.11,22-11-2024,Hyderabad,B2B,-394.27
+1130,Sneha Jain,Accessories,Watches,4,4402.24,0.02,17256.78,31-07-2024,Bengaluru,B2C,507.3
+1131,Karan Gupta,Jeans,Ripped Denim,4,3928.35,0.23,12099.32,10-05-2025,Hyderabad,B2C,194.0
+1132,Neha Yadav,Jackets,Denim Jacket,6,2934.29,0.25,13204.3,10-07-2025,Hyderabad,B2C,380.54
+1133,Vivaan Patel,Jeans,Boyfriend Jeans,2,2379.17,0.21,3759.09,25-07-2024,Bengaluru,B2C,86.49
+1134,Ananya Sharma,T-Shirts,Graphic Tee,4,1360.66,0.21,4299.69,04-12-2024,Pune,B2C,2858.08
+1135,Riya Yadav,Jeans,Ripped Denim,4,2781.34,0.11,9901.57,01-04-2024,Bengaluru,B2C,1892.47
+1136,Sneha Singh,T-Shirts,Graphic Tee,1,2165.87,0.33,1451.13,22-11-2024,Mumbai,B2C,138.25
+1137,Rohan Jain,Accessories,Caps,4,4101.43,0.21,12960.52,20-09-2024,Hyderabad,B2C,180.1
+1138,Rahul Reddy,Accessories,Watches,4,4186.85,0.03,16244.98,08-07-2024,Ahmedabad,B2C,43.14
+1139,Priya Gupta,Jeans,Ripped Denim,5,2992.52,0.21,11820.45,29-08-2024,Bengaluru,B2C,-361.13
+1140,Arjun Patel,Accessories,Sunglasses,6,1329.9,0.21,6303.73,17-01-2025,Bengaluru,B2C,1150.07
+1141,Ananya Reddy,Accessories,Watches,2,2782.41,0.32,3784.08,14-07-2025,Bengaluru,B2B,-341.85
+1142,Arjun Verma,Dresses,Casual Midi,4,4524.78,0.02,17737.14,01-03-2025,Bengaluru,B2B,1691.07
+1143,Meera Patel,Jackets,Puffer Coat,1,3018.06,0.21,2384.27,06-03-2024,Mumbai,B2B,-873.06
+1144,Rohan Mehta,Shoes,Loafers,6,2097.65,0.32,8558.41,06-07-2025,Hyderabad,B2C,-286.11
+1145,Aman Singh,Dresses,Casual Midi,4,3854.04,0.16,12949.57,10-03-2025,Ahmedabad,B2B,842.5
+1146,Neha Kumar,Jeans,Boyfriend Jeans,1,2270.43,0.21,1793.64,22-11-2024,Delhi,B2B,1962.16
+1147,Ananya Jain,Shoes,Slip-ons,4,3947.5,0.21,12474.1,27-08-2024,Hyderabad,B2B,207.06
+1148,Sneha Patel,Jeans,Straight Cut,5,2781.34,0.31,9595.62,13-03-2025,Hyderabad,B2C,1685.37
+1149,Sneha Mehta,Dresses,Bodycon,3,1164.23,0.08,3213.27,27-05-2024,Bengaluru,B2B,2871.14
+1150,Meera Verma,Dresses,Wrap Dress,5,2781.34,0.32,9456.56,04-04-2024,Ahmedabad,B2C,73.85
+1151,Aditya Verma,Accessories,Belts,4,2926.6,0.3,8194.48,16-01-2024,Mumbai,B2C,2998.29
+1152,Tanvi Verma,Shoes,Loafers,4,2894.77,0.13,10073.8,02-01-2025,Bengaluru,B2B,864.02
+1153,Ishaan Verma,Accessories,Caps,6,514.86,0.21,2440.44,22-11-2024,Hyderabad,B2B,519.36
+1154,Karan Gupta,Jeans,Ripped Denim,5,2596.52,0.26,9607.12,22-11-2024,Bengaluru,B2B,-263.81
+1155,Aman Sharma,Dresses,Maxi Dress,2,3440.61,0.14,5917.85,24-08-2024,Delhi,B2B,1022.93
+1156,Tanvi Reddy,Jackets,Puffer Coat,4,373.94,0.21,1181.65,22-11-2024,Hyderabad,B2C,2758.85
+1157,Arjun Jain,Jeans,Slim Fit Jeans,3,3212.97,0.21,7614.74,10-02-2025,Hyderabad,B2B,1260.01
+1158,Kavya Kumar,Accessories,Watches,4,3354.5,0.21,10600.22,21-01-2025,Delhi,B2C,-314.47
+1159,Ishaan Reddy,Shoes,Slip-ons,2,4620.02,0.21,7299.63,03-08-2025,Mumbai,B2C,2702.34
+1160,Rahul Gupta,Dresses,Maxi Dress,1,3059.07,0.25,2294.3,19-03-2024,Ahmedabad,B2C,2338.6
+1161,Meera Singh,Shoes,Boots,2,4879.32,0.21,7709.33,18-03-2024,Hyderabad,B2C,305.51
+1162,Pooja Yadav,Accessories,Sunglasses,4,4723.37,0.24,14359.04,28-03-2024,Ahmedabad,B2C,-705.97
+1163,Meera Singh,Jackets,Bomber Jacket,4,800.79,0.21,2530.5,22-11-2024,Mumbai,B2B,723.92
+1164,Arjun Sharma,Dresses,Casual Midi,2,737.4,0.11,1312.57,25-10-2024,Mumbai,B2C,2604.54
+1165,Meera Singh,Jeans,Straight Cut,3,1561.51,0.21,3700.78,09-10-2024,Mumbai,B2C,6.8
+1166,Tanvi Reddy,Jeans,Ripped Denim,4,936.8,0.21,2960.29,24-01-2025,Hyderabad,B2C,2294.14
+1167,Kavya Gupta,Accessories,Watches,4,1244.0,0.21,3931.04,22-11-2024,Bengaluru,B2C,2127.9
+1168,Priya Mehta,Jackets,Leather Jacket,6,2781.34,0.21,13183.55,17-07-2025,Bengaluru,B2C,-161.41
+1169,Sneha Yadav,Jackets,Puffer Coat,3,1437.5,0.25,3234.38,16-03-2024,Bengaluru,B2C,603.22
+1170,Karan Sharma,Dresses,Casual Midi,6,4117.8,0.32,16800.62,11-09-2024,Pune,B2C,1450.71
+1171,Ishaan Mehta,Dresses,Casual Midi,2,2781.34,0.21,4394.52,15-06-2025,Ahmedabad,B2B,496.48
+1172,Kabir Sharma,Shoes,Loafers,4,2781.34,0.34,7342.74,25-05-2024,Bengaluru,B2C,-172.53
+1173,Riya Kumar,Shoes,Boots,4,2426.5,0.21,7667.74,27-04-2024,Mumbai,B2C,2200.2
+1174,Aman Singh,Accessories,Watches,4,2781.34,0.34,7342.74,18-02-2025,Hyderabad,B2B,-883.23
+1175,Pooja Reddy,Dresses,Wrap Dress,4,3612.26,0.21,11414.74,22-11-2024,Bengaluru,B2B,463.17
+1176,Arjun Patel,Jeans,Ripped Denim,4,2780.26,0.21,8785.62,26-04-2024,Bengaluru,B2C,-309.89
+1177,Tanvi Reddy,Accessories,Sunglasses,2,1771.97,0.21,2799.71,22-11-2024,Hyderabad,B2B,1385.7
+1178,Sneha Singh,Dresses,Casual Midi,4,3559.13,0.35,9253.74,22-11-2024,Hyderabad,B2C,804.0
+1179,Aarav Yadav,T-Shirts,Crop Top,3,2781.34,0.2,6675.22,22-02-2025,Bengaluru,B2B,-330.99
+1180,Ananya Patel,Dresses,Maxi Dress,1,2826.76,0.21,2233.14,22-05-2025,Mumbai,B2C,2100.45
+1181,Pooja Jain,Jackets,Puffer Coat,4,781.36,0.26,2312.83,03-02-2024,Mumbai,B2B,2461.16
+1182,Neha Reddy,T-Shirts,Graphic Tee,6,3168.23,0.22,14827.32,30-07-2024,Bengaluru,B2C,1387.43
+1183,Kavya Patel,Jeans,Boyfriend Jeans,4,4332.68,0.24,13171.35,25-02-2025,Pune,B2C,2464.32
+1184,Ishaan Verma,Jeans,Straight Cut,4,968.21,0.22,3020.82,18-03-2024,Mumbai,B2B,1062.45
+1185,Pooja Yadav,Jackets,Denim Jacket,6,4383.87,0.03,25514.12,01-01-2025,Hyderabad,B2B,2872.51
+1186,Priya Gupta,Jeans,Ripped Denim,5,3016.29,0.17,12517.6,22-11-2024,Bengaluru,B2C,-503.05
+1187,Pooja Sharma,Jeans,Ripped Denim,4,2781.34,0.05,10569.09,22-11-2024,Hyderabad,B2C,-670.32
+1188,Vivaan Mehta,Accessories,Watches,4,3587.37,0.21,11336.09,07-04-2024,Mumbai,B2B,1374.72
+1189,Aarav Sharma,Dresses,Casual Midi,6,4944.33,0.05,28182.68,27-01-2025,Mumbai,B2C,253.41
+1190,Meera Singh,Jackets,Bomber Jacket,4,971.41,0.0,3885.64,26-03-2025,Pune,B2B,1464.3
+1191,Aditya Kumar,Shoes,Loafers,3,3071.0,0.34,6080.58,23-05-2024,Mumbai,B2B,1213.59
+1192,Aarav Patel,Dresses,Bodycon,4,2694.76,0.1,9701.14,02-09-2024,Ahmedabad,B2B,1552.33
+1193,Kabir Gupta,T-Shirts,Classic Tee,3,4243.17,0.19,10310.9,22-11-2024,Mumbai,B2C,48.74
+1194,Meera Jain,T-Shirts,Classic Tee,5,2654.93,0.25,9955.99,03-07-2025,Hyderabad,B2C,239.63
+1195,Rohan Jain,Dresses,Wrap Dress,6,3281.18,0.24,14962.18,23-03-2025,Ahmedabad,B2C,-22.08
+1196,Pooja Reddy,Shoes,Sneakers,4,2781.34,0.23,8566.53,22-11-2024,Delhi,B2B,985.65
+1197,Rahul Gupta,Jackets,Denim Jacket,3,4405.26,0.04,12687.15,09-12-2024,Mumbai,B2C,1849.29
+1198,Riya Yadav,Dresses,Maxi Dress,4,2648.17,0.13,9215.63,15-04-2024,Mumbai,B2B,1963.12
+1199,Aarav Verma,T-Shirts,Classic Tee,1,2100.0,0.21,1659.0,06-02-2024,Hyderabad,B2B,287.21
+1200,Priya Kumar,Shoes,Boots,4,2659.59,0.06,10000.06,22-11-2024,Bengaluru,B2C,129.23
+1201,Aditya Jain,Jackets,Denim Jacket,4,2781.34,0.21,8789.03,07-11-2024,Bengaluru,B2C,1366.76
+1202,Karan Verma,Shoes,Loafers,3,2781.34,0.08,7676.5,22-11-2024,Hyderabad,B2C,1952.33
+1203,Neha Jain,Jackets,Puffer Coat,4,4817.57,0.05,18306.77,14-02-2024,Bengaluru,B2B,1803.39
+1204,Aditya Reddy,Jackets,Leather Jacket,2,3294.91,0.21,5205.96,13-05-2024,Hyderabad,B2C,571.81
+1205,Ishaan Yadav,Accessories,Sunglasses,5,4734.71,0.21,18702.1,22-11-2024,Bengaluru,B2B,256.13
+1206,Neha Yadav,T-Shirts,Crop Top,5,4306.67,0.21,17011.35,07-11-2024,Delhi,B2B,2343.7
+1207,Aditya Verma,Jackets,Bomber Jacket,6,530.07,0.21,2512.53,27-06-2024,Bengaluru,B2C,1992.31
+1208,Pooja Kumar,Jeans,Slim Fit Jeans,3,2781.34,0.21,6591.78,15-08-2024,Hyderabad,B2C,1745.14
+1209,Nikhil Reddy,Accessories,Belts,5,652.44,0.07,3033.85,11-05-2024,Hyderabad,B2C,-829.21
+1210,Rahul Reddy,Shoes,Sneakers,4,2156.49,0.21,6814.51,25-06-2024,Pune,B2C,119.42
+1211,Tanvi Reddy,Jeans,Slim Fit Jeans,4,1686.99,0.19,5465.85,22-11-2024,Ahmedabad,B2C,2538.61
+1212,Karan Sharma,Dresses,Wrap Dress,4,1987.83,0.17,6599.6,29-05-2025,Pune,B2C,275.51
+1213,Priya Sharma,Jeans,Slim Fit Jeans,4,3904.16,0.34,10306.98,03-09-2024,Delhi,B2C,2985.57
+1214,Kabir Singh,Jeans,Ripped Denim,3,1794.62,0.13,4683.96,26-12-2024,Ahmedabad,B2C,2952.02
+1215,Rahul Yadav,Shoes,Boots,1,2781.34,0.21,2197.26,22-11-2024,Ahmedabad,B2C,-478.04
+1216,Ishaan Sharma,Accessories,Watches,1,2781.34,0.05,2642.27,22-06-2025,Hyderabad,B2C,2767.69
+1217,Ishaan Patel,Shoes,Sneakers,6,2781.34,0.21,13183.55,13-05-2025,Bengaluru,B2C,2558.4
+1218,Ananya Reddy,Dresses,Bodycon,3,3749.78,0.21,8886.98,02-01-2024,Hyderabad,B2C,2977.13
+1219,Rahul Reddy,Dresses,Maxi Dress,6,4847.4,0.21,22976.68,23-05-2025,Mumbai,B2B,387.24
+1220,Aditya Gupta,Jackets,Bomber Jacket,4,2781.34,0.21,8789.03,24-12-2024,Delhi,B2C,543.75
+1221,Rahul Mehta,Accessories,Caps,4,1950.79,0.29,5540.24,18-08-2024,Delhi,B2C,-919.69
+1222,Aditya Gupta,Jackets,Puffer Coat,3,1056.25,0.21,2503.31,05-04-2024,Bengaluru,B2C,-876.03
+1223,Tanvi Mehta,Accessories,Watches,3,2781.34,0.21,6591.78,23-02-2025,Bengaluru,B2C,1642.39
+1224,Arjun Sharma,Jackets,Bomber Jacket,4,4247.32,0.21,13421.53,13-03-2025,Bengaluru,B2B,-612.05
+1225,Kavya Kumar,Jeans,Straight Cut,4,1749.26,0.17,5807.54,03-04-2024,Pune,B2C,2541.97
+1226,Pooja Sharma,Jackets,Bomber Jacket,5,1537.98,0.2,6151.92,09-04-2024,Bengaluru,B2B,2882.82
+1227,Karan Sharma,Dresses,Wrap Dress,4,2267.57,0.3,6349.2,29-08-2024,Hyderabad,B2C,1857.22
+1228,Arjun Yadav,Dresses,Wrap Dress,3,1085.67,0.21,2573.04,22-11-2024,Hyderabad,B2B,2989.08
+1229,Tanvi Patel,Accessories,Watches,6,4596.62,0.21,21787.98,10-02-2025,Hyderabad,B2C,832.63
+1230,Arjun Mehta,T-Shirts,Oversized T-shirt,3,2781.34,0.27,6091.13,18-04-2024,Hyderabad,B2C,1142.53
+1231,Priya Mehta,Jackets,Leather Jacket,4,3162.12,0.21,9992.3,27-05-2024,Hyderabad,B2C,583.17
+1232,Vivaan Yadav,Jackets,Bomber Jacket,5,395.09,0.11,1758.15,18-05-2025,Ahmedabad,B2B,201.92
+1233,Ishaan Patel,Accessories,Caps,4,719.65,0.32,1957.45,11-05-2025,Delhi,B2C,2165.96
+1234,Aman Mehta,T-Shirts,Crop Top,3,2764.15,0.06,7794.9,24-07-2024,Bengaluru,B2C,2672.12
+1235,Priya Gupta,Accessories,Watches,4,3286.43,0.21,10385.12,16-01-2025,Pune,B2C,898.33
+1236,Kabir Singh,Dresses,Bodycon,5,3537.6,0.21,13973.52,15-06-2024,Ahmedabad,B2C,-114.6
+1237,Priya Mehta,Jeans,Straight Cut,4,2781.34,0.21,8789.03,26-06-2024,Ahmedabad,B2C,1433.38
+1238,Sneha Mehta,Jackets,Denim Jacket,6,1325.58,0.21,6283.25,22-11-2024,Bengaluru,B2C,2865.94
+1239,Kavya Kumar,Jackets,Denim Jacket,4,2781.34,0.22,8677.78,24-09-2024,Hyderabad,B2B,-400.28
+1240,Tanvi Mehta,Jeans,Slim Fit Jeans,4,957.67,0.21,3026.24,29-10-2024,Hyderabad,B2B,1946.93
+1241,Ishaan Verma,Dresses,Wrap Dress,4,3989.02,0.24,12126.62,23-06-2024,Pune,B2C,-609.59
+1242,Karan Singh,Jeans,Boyfriend Jeans,4,3375.84,0.21,10667.65,10-11-2024,Hyderabad,B2C,42.24
+1243,Arjun Yadav,Jackets,Leather Jacket,1,3042.8,0.02,2981.94,27-05-2025,Hyderabad,B2C,193.42
+1244,Rohan Verma,T-Shirts,Graphic Tee,6,2976.2,0.16,15000.05,03-07-2024,Pune,B2C,1538.0
+1245,Priya Verma,T-Shirts,Oversized T-shirt,3,1044.65,0.27,2287.78,20-03-2025,Hyderabad,B2B,533.27
+1246,Kabir Sharma,T-Shirts,Graphic Tee,6,2795.86,0.21,13252.38,19-08-2024,Hyderabad,B2B,-589.17
+1247,Rahul Kumar,Dresses,Bodycon,1,1666.89,0.21,1316.84,17-05-2024,Bengaluru,B2C,2000.46
+1248,Aarav Verma,Jeans,Ripped Denim,4,916.67,0.21,2896.68,10-01-2025,Delhi,B2B,2506.18
+1249,Tanvi Sharma,Jackets,Puffer Coat,4,2781.34,0.02,10902.85,22-11-2024,Hyderabad,B2B,1807.47
+1250,Kavya Mehta,Jeans,Slim Fit Jeans,4,2781.34,0.22,8677.78,04-03-2025,Mumbai,B2C,-543.95
+1251,Neha Reddy,T-Shirts,Oversized T-shirt,4,4208.04,0.13,14643.98,13-06-2024,Ahmedabad,B2C,2732.5
+1252,Aarav Sharma,Jackets,Bomber Jacket,4,2781.34,0.21,8789.03,20-05-2025,Bengaluru,B2C,1894.25
+1253,Ananya Yadav,T-Shirts,Crop Top,5,535.38,0.31,1847.06,03-01-2025,Mumbai,B2C,2404.98
+1254,Rohan Singh,T-Shirts,Classic Tee,6,2357.26,0.31,9759.06,22-11-2024,Hyderabad,B2B,87.33
+1255,Sneha Singh,Shoes,Slip-ons,2,2781.34,0.34,3671.37,16-04-2024,Bengaluru,B2C,1275.77
+1256,Tanvi Mehta,Shoes,Loafers,6,4354.11,0.25,19593.49,22-11-2024,Hyderabad,B2B,-816.11
+1257,Aarav Jain,Jackets,Denim Jacket,4,1352.73,0.31,3733.53,07-04-2024,Ahmedabad,B2B,383.0
+1258,Rohan Jain,Accessories,Caps,4,2781.34,0.05,10569.09,22-11-2024,Bengaluru,B2C,-36.43
+1259,Aman Verma,Jackets,Puffer Coat,4,2195.4,0.21,6937.46,03-04-2025,Bengaluru,B2C,-525.17
+1260,Arjun Mehta,Shoes,Sneakers,4,2781.34,0.29,7899.01,07-11-2024,Bengaluru,B2C,453.37
+1261,Pooja Gupta,T-Shirts,Graphic Tee,4,3119.77,0.13,10856.8,09-04-2024,Hyderabad,B2C,2319.54
+1262,Arjun Sharma,Jackets,Denim Jacket,3,4162.64,0.14,10739.61,22-11-2024,Hyderabad,B2B,828.18
+1263,Arjun Mehta,Jeans,Boyfriend Jeans,1,4236.09,0.27,3092.35,31-05-2025,Delhi,B2C,1944.86
+1264,Nikhil Yadav,Dresses,Casual Midi,4,4577.85,0.06,17212.72,16-04-2024,Hyderabad,B2C,2525.56
+1265,Priya Mehta,Shoes,Loafers,6,2428.37,0.21,11510.47,08-06-2025,Bengaluru,B2C,255.64
+1266,Neha Verma,Accessories,Watches,4,3527.07,0.05,13402.87,01-07-2024,Hyderabad,B2C,-538.38
+1267,Nikhil Reddy,Jackets,Leather Jacket,4,3468.94,0.19,11239.37,08-03-2025,Delhi,B2B,-418.69
+1268,Neha Patel,Accessories,Belts,3,3511.93,0.21,8323.27,29-10-2024,Delhi,B2C,2256.1
+1269,Karan Mehta,T-Shirts,Graphic Tee,4,4045.12,0.24,12297.16,25-01-2025,Hyderabad,B2C,-784.79
+1270,Neha Reddy,Accessories,Sunglasses,4,4583.99,0.23,14118.69,13-07-2025,Ahmedabad,B2C,795.26
+1271,Rahul Singh,Accessories,Belts,4,2781.34,0.21,8789.03,27-09-2024,Hyderabad,B2C,322.25
+1272,Vivaan Singh,Accessories,Watches,6,3936.21,0.3,16532.08,22-11-2024,Hyderabad,B2C,-120.15
+1273,Aman Singh,Jeans,Slim Fit Jeans,4,2196.06,0.21,6939.55,05-12-2024,Ahmedabad,B2C,1473.12
+1274,Arjun Gupta,Shoes,Sneakers,4,3318.64,0.09,12079.85,24-11-2024,Mumbai,B2B,26.36
+1275,Aarav Jain,Accessories,Sunglasses,6,2691.06,0.1,14531.72,22-11-2024,Mumbai,B2B,2886.52
+1276,Aditya Verma,Dresses,Maxi Dress,4,1301.92,0.29,3697.45,21-03-2025,Mumbai,B2C,1744.17
+1277,Ishaan Sharma,T-Shirts,Oversized T-shirt,2,2781.34,0.21,4394.52,13-03-2024,Hyderabad,B2B,552.13
+1278,Sneha Gupta,Accessories,Caps,1,856.04,0.21,676.27,05-03-2024,Mumbai,B2C,2712.19
+1279,Kavya Reddy,T-Shirts,Crop Top,2,4655.45,0.29,6610.74,09-06-2024,Hyderabad,B2C,2189.94
+1280,Rohan Patel,Dresses,Bodycon,4,4837.22,0.23,14898.64,12-01-2024,Pune,B2C,-832.91
+1281,Karan Jain,Dresses,Casual Midi,2,3816.99,0.12,6717.9,08-06-2025,Ahmedabad,B2C,2338.99
+1282,Rahul Reddy,Jeans,Slim Fit Jeans,1,4682.14,0.16,3933.0,22-11-2024,Mumbai,B2B,1902.36
+1283,Kabir Singh,Shoes,Boots,4,770.21,0.32,2094.97,06-04-2025,Hyderabad,B2C,1336.68
+1284,Ishaan Mehta,Dresses,Bodycon,3,2781.34,0.21,6591.78,22-03-2025,Pune,B2C,1931.89
+1285,Pooja Gupta,Shoes,Slip-ons,5,811.51,0.03,3935.82,23-05-2024,Mumbai,B2C,-698.4
+1286,Nikhil Reddy,T-Shirts,Classic Tee,4,1299.98,0.21,4107.94,06-07-2025,Pune,B2C,569.99
+1287,Rohan Yadav,Dresses,Bodycon,4,2164.89,0.23,6667.86,22-11-2024,Pune,B2B,1265.43
+1288,Riya Gupta,Dresses,Wrap Dress,1,2781.34,0.02,2725.71,13-02-2024,Hyderabad,B2B,878.7
+1289,Vivaan Gupta,Shoes,Sneakers,2,2750.45,0.29,3905.64,11-07-2025,Hyderabad,B2C,1350.72
+1290,Meera Verma,T-Shirts,Crop Top,4,4141.01,0.21,13085.59,07-01-2024,Bengaluru,B2B,-80.04
+1291,Neha Singh,Dresses,Bodycon,3,2781.34,0.29,5924.25,28-02-2025,Bengaluru,B2C,915.26
+1292,Sneha Sharma,Jeans,Straight Cut,4,2781.34,0.06,10457.84,22-11-2024,Pune,B2C,2689.79
+1293,Tanvi Reddy,Dresses,Casual Midi,4,2781.34,0.23,8566.53,28-03-2024,Bengaluru,B2C,926.67
+1294,Tanvi Singh,Jeans,Ripped Denim,4,1154.86,0.09,4203.69,16-12-2024,Mumbai,B2B,512.85
+1295,Aarav Verma,Jeans,Slim Fit Jeans,4,2670.49,0.05,10147.86,02-05-2025,Bengaluru,B2C,2009.53
+1296,Rohan Reddy,T-Shirts,Oversized T-shirt,4,4515.75,0.23,13908.51,14-01-2025,Hyderabad,B2B,2753.69
+1297,Kabir Reddy,Shoes,Slip-ons,4,2781.34,0.21,8789.03,26-08-2024,Bengaluru,B2B,31.22
+1298,Nikhil Jain,T-Shirts,Classic Tee,2,2062.64,0.21,3258.97,22-11-2024,Hyderabad,B2C,1341.48
+1299,Nikhil Gupta,Jackets,Leather Jacket,4,3498.85,0.14,12036.04,09-05-2025,Bengaluru,B2B,15.11
